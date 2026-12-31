@@ -45,8 +45,8 @@ If either source cannot be fetched or its content does not support a reliable
 update, do not guess; report the blocker as incomplete. If there is no useful
 change or the page is already current, call `noop` with a brief reason.
 
-When you make a meaningful update, open one non-draft pull request against
-`main` for Mona to review. Describe the changes and cite the source pages in the
-pull request. Use the configured `create-pull-request` safe output only; do
-not push changes directly to `main`, merge the pull request, or write to GitHub
-through another tool.
+When you make a meaningful update, open one non-draft pull request for Mona to
+review against `main`. Describe the changes and cite the source pages in the pull
+request. Use the configured `create-pull-request` safe output only; do not push
+changes directly to `main`, merge the pull request, or write to GitHub through
+another tool.
