@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 tools:
   edit: true
   web-fetch:
@@ -30,10 +31,11 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and the existing `site/content/github-info.md` first.
-Then use web fetch to read both:
+Then use web fetch to read all three sources:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Update only `site/content/github-info.md`. Keep its practical developer focus
 and concise style. Select recent, useful updates supported by the fetched
