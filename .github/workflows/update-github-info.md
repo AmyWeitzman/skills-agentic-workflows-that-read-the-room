@@ -8,6 +8,7 @@ on:
 permissions:
   contents: read
 strict: true
+model: gpt-4.1
 engine:
   id: copilot
   copilot-sdk: true
@@ -17,8 +18,8 @@ network:
     - github.com
     - awesome-copilot.github.com
 tools:
+  bash: [curl]
   edit: true
-  web-fetch:
 safe-outputs:
   create-pull-request:
     allowed-files:
@@ -31,7 +32,9 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and the existing `site/content/github-info.md` first.
-Then use web fetch to read all three sources:
+Fetch each source with shell `curl --allow-url <host>`: use `github.blog` for
+the first two and `awesome-copilot.github.com` for the third. Copilot API-proxy
+mode disables its native web-fetch tool.
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
